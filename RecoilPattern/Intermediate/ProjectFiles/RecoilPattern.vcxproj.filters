@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\RecoilPattern.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{F31BBDD1-B3E8-3BCC-9652-680E16935819}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\RecoilPattern_Proto.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\RecoilPattern_ProtoEditor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\.vsconfig" />
+    <Filter Include="Config">
+      <UniqueIdentifier>{FA535FFB-25E1-3D20-B416-52F9BE21E06E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEditorPerProjectUserSettings.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Plugins">
+      <UniqueIdentifier>{BB38096A-B391-30DC-A0D4-4F3EA6B44507}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Plugins\AdvancedRecoilSystem">
+      <UniqueIdentifier>{F1C7C1E7-B907-3AF7-B92F-E0C2C753B814}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Plugins\AdvancedRecoilSystem\Source">
+      <UniqueIdentifier>{753D50D5-3B26-38C3-AAA2-6B2081233F0D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Plugins\AdvancedRecoilSystem\Source\AdvancedRecoilSystem">
+      <UniqueIdentifier>{0EA0B7E2-41FB-30B7-93B4-ECC6C4DD9C88}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Plugins\AdvancedRecoilSystem\Source\AdvancedRecoilSystem\AdvancedRecoilSystem.Build.cs">
+      <Filter>Plugins\AdvancedRecoilSystem\Source\AdvancedRecoilSystem</Filter>
+    </None>
+    <Filter Include="Plugins\AdvancedRecoilSystem\Source\AdvancedRecoilSystem\Private">
+      <UniqueIdentifier>{196CBC0E-6DA9-386F-9F98-70E39B89AC00}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Plugins\AdvancedRecoilSystem\Source\AdvancedRecoilSystem\Private\AdvancedRecoilSystem.cpp">
+      <Filter>Plugins\AdvancedRecoilSystem\Source\AdvancedRecoilSystem\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Plugins\AdvancedRecoilSystem\Source\AdvancedRecoilSystem\Private\Recoil.cpp">
+      <Filter>Plugins\AdvancedRecoilSystem\Source\AdvancedRecoilSystem\Private</Filter>
+    </ClCompile>
+    <Filter Include="Plugins\AdvancedRecoilSystem\Source\AdvancedRecoilSystem\Public">
+      <UniqueIdentifier>{592D6927-8DBA-34A8-8FCD-8BD87AF7E07F}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Plugins\AdvancedRecoilSystem\Source\AdvancedRecoilSystem\Public\AdvancedRecoilSystem.h">
+      <Filter>Plugins\AdvancedRecoilSystem\Source\AdvancedRecoilSystem\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\AdvancedRecoilSystem\Source\AdvancedRecoilSystem\Public\Recoil.h">
+      <Filter>Plugins\AdvancedRecoilSystem\Source\AdvancedRecoilSystem\Public</Filter>
+    </ClInclude>
+    <None Include="..\..\Plugins\AdvancedRecoilSystem\AdvancedRecoilSystem.uplugin">
+      <Filter>Plugins\AdvancedRecoilSystem</Filter>
+    </None>
+    <Filter Include="Plugins\AdvancedRecoilSystem\Config">
+      <UniqueIdentifier>{9B443146-1BCC-3FF1-9E93-D311EAB8932E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Plugins\AdvancedRecoilSystem\Config\FilterPlugin.ini">
+      <Filter>Plugins\AdvancedRecoilSystem\Config</Filter>
+    </None>
+    <Filter Include="Plugins\AdvancedRecoilSystem\Resources">
+      <UniqueIdentifier>{E09F994D-266E-3966-8967-965AC807C289}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Plugins\AdvancedRecoilSystem\Resources\Icon128.png">
+      <Filter>Plugins\AdvancedRecoilSystem\Resources</Filter>
+    </None>
+    <Filter Include="Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor">
+      <UniqueIdentifier>{C177E9CA-82C2-3C78-92CA-F9E48BC244F2}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\RecoilPatternEditor.Build.cs">
+      <Filter>Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor</Filter>
+    </None>
+    <Filter Include="Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Private">
+      <UniqueIdentifier>{C2F8A195-9A90-3036-9942-6CB18EA1EBAC}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Private\RecoilPatternAssetTypeActions.cpp">
+      <Filter>Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Private\RecoilPatternEditor.cpp">
+      <Filter>Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Private</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Private\RecoilPatternEditor.h">
+      <Filter>Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Private</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Private\RecoilPatternEditorCommands.cpp">
+      <Filter>Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Private</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Private\RecoilPatternEditorCommands.h">
+      <Filter>Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Private</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Private\RecoilPatternEditorHelperTypes.h">
+      <Filter>Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Private</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Private\RecoilPatternEditorModule.cpp">
+      <Filter>Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Private\RecoilPatternFactory.cpp">
+      <Filter>Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Private</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Private\RecoilPatternFactory.h">
+      <Filter>Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Private</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Private\SRecoilPatternDialog.cpp">
+      <Filter>Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Private</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Private\SRecoilPatternDialog.h">
+      <Filter>Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Private</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Private\SUnitsCollectionBackgroundWidget.cpp">
+      <Filter>Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Private</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Private\SUnitsCollectionBackgroundWidget.h">
+      <Filter>Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Private</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Private\SUnitsCollectionWidget.cpp">
+      <Filter>Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Private</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Private\SUnitsCollectionWidget.h">
+      <Filter>Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Private</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Private\UnitsCollectionSelection.cpp">
+      <Filter>Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Private</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Private\UnitsCollectionSelection.h">
+      <Filter>Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Private</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Private\UnitsCollectionWidgetDragOperations.h">
+      <Filter>Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Private</Filter>
+    </ClInclude>
+    <Filter Include="Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Public">
+      <UniqueIdentifier>{BAD58DDA-5553-3333-8014-68834CC5C660}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Public\IRecoilPatternEditor.h">
+      <Filter>Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Public\RecoilPatternAssetTypeActions.h">
+      <Filter>Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Public\RecoilPatternEditorModule.h">
+      <Filter>Plugins\AdvancedRecoilSystem\Source\RecoilPatternEditor\Public</Filter>
+    </ClInclude>
+    <Filter Include="Plugins\AdvancedRecoilSystem\Source\RecoilPattern">
+      <UniqueIdentifier>{B3D5DFAF-3F74-3DBD-9E73-951CF72A3B7E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Plugins\AdvancedRecoilSystem\Source\RecoilPattern\RecoilPattern.Build.cs">
+      <Filter>Plugins\AdvancedRecoilSystem\Source\RecoilPattern</Filter>
+    </None>
+    <Filter Include="Plugins\AdvancedRecoilSystem\Source\RecoilPattern\Private">
+      <UniqueIdentifier>{B6F5F4A3-E121-3F12-8AE7-DAD3B5D3546F}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Plugins\AdvancedRecoilSystem\Source\RecoilPattern\Private\RecoilPattern.cpp">
+      <Filter>Plugins\AdvancedRecoilSystem\Source\RecoilPattern\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Plugins\AdvancedRecoilSystem\Source\RecoilPattern\Private\RecoilPatternModule.cpp">
+      <Filter>Plugins\AdvancedRecoilSystem\Source\RecoilPattern\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Plugins\AdvancedRecoilSystem\Source\RecoilPattern\Private\RecoilUnitsCollection.cpp">
+      <Filter>Plugins\AdvancedRecoilSystem\Source\RecoilPattern\Private</Filter>
+    </ClCompile>
+    <Filter Include="Plugins\AdvancedRecoilSystem\Source\RecoilPattern\Public">
+      <UniqueIdentifier>{F9F26CC8-ED96-37F0-8D77-8574BD0A54F7}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Plugins\AdvancedRecoilSystem\Source\RecoilPattern\Public\RecoilPattern.h">
+      <Filter>Plugins\AdvancedRecoilSystem\Source\RecoilPattern\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\AdvancedRecoilSystem\Source\RecoilPattern\Public\RecoilPatternModule.h">
+      <Filter>Plugins\AdvancedRecoilSystem\Source\RecoilPattern\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\AdvancedRecoilSystem\Source\RecoilPattern\Public\RecoilUnitsCollection.h">
+      <Filter>Plugins\AdvancedRecoilSystem\Source\RecoilPattern\Public</Filter>
+    </ClInclude>
+    <Filter Include="Source\RecoilPattern_Proto">
+      <UniqueIdentifier>{25216FEF-1D73-3E73-B9C2-20159E92062A}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\RecoilPattern_Proto\RecoilPattern_Proto.Build.cs">
+      <Filter>Source\RecoilPattern_Proto</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\RecoilPattern_Proto\RecoilPattern_Proto.cpp">
+      <Filter>Source\RecoilPattern_Proto</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RecoilPattern_Proto\RecoilPattern_Proto.h">
+      <Filter>Source\RecoilPattern_Proto</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

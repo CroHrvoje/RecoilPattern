@@ -1,0 +1,11 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.AdvancedRecoilSystem.cpp.obj": [
+			"AdvancedRecoilSystem.init.gen.cpp.obj",
+			"Recoil.gen.cpp.obj",
+			"AdvancedRecoilSystem.cpp.obj",
+			"Recoil.cpp.obj"
+		]
+	}
+}

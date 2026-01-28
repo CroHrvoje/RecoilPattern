@@ -1,0 +1,1 @@
+#include "C:/Users/Hrvoje/Documents/Unreal Projects/RecoilPattern_Proto/Plugins/AdvancedRecoilSystem/Source/AdvancedRecoilSystem/Public/Recoil.h"

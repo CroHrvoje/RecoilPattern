@@ -1,0 +1,19 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.RecoilPatternEditor.cpp.obj": [
+			"RecoilPatternEditor.init.gen.cpp.obj",
+			"RecoilPatternEditorHelperTypes.gen.cpp.obj",
+			"RecoilPatternFactory.gen.cpp.obj",
+			"RecoilPatternAssetTypeActions.cpp.obj",
+			"RecoilPatternEditor.cpp.obj",
+			"RecoilPatternEditorCommands.cpp.obj",
+			"RecoilPatternEditorModule.cpp.obj",
+			"RecoilPatternFactory.cpp.obj",
+			"SRecoilPatternDialog.cpp.obj",
+			"SUnitsCollectionBackgroundWidget.cpp.obj",
+			"SUnitsCollectionWidget.cpp.obj",
+			"UnitsCollectionSelection.cpp.obj"
+		]
+	}
+}

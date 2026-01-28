@@ -1,0 +1,11 @@
+{
+	"SourceFiles": [
+		"C:\\Users\\Hrvoje\\Documents\\Unreal Projects\\RecoilPattern_Proto\\Source\\RecoilPattern_Proto\\RecoilPattern_Proto.Build.cs",
+		"C:\\Users\\Hrvoje\\Documents\\Unreal Projects\\RecoilPattern_Proto\\Plugins\\AdvancedRecoilSystem\\Source\\AdvancedRecoilSystem\\AdvancedRecoilSystem.Build.cs",
+		"C:\\Users\\Hrvoje\\Documents\\Unreal Projects\\RecoilPattern_Proto\\Plugins\\AdvancedRecoilSystem\\Source\\RecoilPatternEditor\\RecoilPatternEditor.Build.cs",
+		"C:\\Users\\Hrvoje\\Documents\\Unreal Projects\\RecoilPattern_Proto\\Plugins\\AdvancedRecoilSystem\\Source\\RecoilPattern\\RecoilPattern.Build.cs",
+		"C:\\Users\\Hrvoje\\Documents\\Unreal Projects\\RecoilPattern_Proto\\Source\\RecoilPattern_Proto.Target.cs",
+		"C:\\Users\\Hrvoje\\Documents\\Unreal Projects\\RecoilPattern_Proto\\Source\\RecoilPattern_ProtoEditor.Target.cs"
+	],
+	"EngineVersion": "5.3.2"
+}

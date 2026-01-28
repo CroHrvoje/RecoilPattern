@@ -1,0 +1,25 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\hrvoje\\documents\\unreal projects\\recoilpattern_proto\\source\\recoilpattern_proto\\private\\recoil.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\hrvoje\\documents\\unreal projects\\recoilpattern_proto\\intermediate\\build\\win64\\x64\\recoilpattern_protoeditor\\development\\engine\\sharedpch.engine.cpp20.inclorderunreal5_0.h.pch",
+        "Includes": [
+            "c:\\users\\hrvoje\\documents\\unreal projects\\recoilpattern_proto\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\recoilpattern_proto\\definitions.recoilpattern_proto.h",
+            "c:\\users\\hrvoje\\documents\\unreal projects\\recoilpattern_proto\\source\\recoilpattern_proto\\public\\recoil.h",
+            "c:\\users\\hrvoje\\documents\\unreal projects\\recoilpattern_proto\\intermediate\\build\\win64\\unrealeditor\\inc\\recoilpattern_proto\\uht\\recoil.generated.h",
+            "c:\\program files\\epic games\\ue_5.3\\engine\\source\\runtime\\engine\\classes\\kismet\\gameplaystatics.h",
+            "c:\\program files\\epic games\\ue_5.3\\engine\\source\\runtime\\engine\\classes\\kismet\\kismetsystemlibrary.h",
+            "c:\\program files\\epic games\\ue_5.3\\engine\\source\\runtime\\coreuobject\\public\\uobject\\propertyaccessutil.h",
+            "c:\\program files\\epic games\\ue_5.3\\engine\\source\\runtime\\coreuobject\\public\\assetregistry\\arfilter.h",
+            "c:\\program files\\epic games\\ue_5.3\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\kismetsystemlibrary.generated.h",
+            "c:\\program files\\epic games\\ue_5.3\\engine\\source\\runtime\\engine\\classes\\sound\\dialoguetypes.h",
+            "c:\\program files\\epic games\\ue_5.3\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\dialoguetypes.generated.h",
+            "c:\\program files\\epic games\\ue_5.3\\engine\\source\\runtime\\engine\\classes\\kismet\\gameplaystaticstypes.h",
+            "c:\\program files\\epic games\\ue_5.3\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\gameplaystaticstypes.generated.h",
+            "c:\\program files\\epic games\\ue_5.3\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\gameplaystatics.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

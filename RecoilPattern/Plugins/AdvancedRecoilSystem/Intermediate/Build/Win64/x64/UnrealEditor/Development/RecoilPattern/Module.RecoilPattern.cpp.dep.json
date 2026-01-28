@@ -1,0 +1,24 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\hrvoje\\documents\\unreal projects\\recoilpattern_proto\\plugins\\advancedrecoilsystem\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\recoilpattern\\module.recoilpattern.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\hrvoje\\documents\\unreal projects\\recoilpattern_proto\\intermediate\\build\\win64\\x64\\recoilpattern_protoeditor\\development\\engine\\sharedpch.engine.cpp20.inclorderunreal5_0.h.pch",
+        "Includes": [
+            "c:\\users\\hrvoje\\documents\\unreal projects\\recoilpattern_proto\\plugins\\advancedrecoilsystem\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\recoilpattern\\definitions.recoilpattern.h",
+            "c:\\users\\hrvoje\\documents\\unreal projects\\recoilpattern_proto\\plugins\\advancedrecoilsystem\\intermediate\\build\\win64\\unrealeditor\\inc\\recoilpattern\\uht\\recoilpattern.gen.cpp",
+            "c:\\users\\hrvoje\\documents\\unreal projects\\recoilpattern_proto\\plugins\\advancedrecoilsystem\\source\\recoilpattern\\public\\recoilpattern.h",
+            "c:\\users\\hrvoje\\documents\\unreal projects\\recoilpattern_proto\\plugins\\advancedrecoilsystem\\intermediate\\build\\win64\\unrealeditor\\inc\\recoilpattern\\uht\\recoilpattern.generated.h",
+            "c:\\users\\hrvoje\\documents\\unreal projects\\recoilpattern_proto\\plugins\\advancedrecoilsystem\\intermediate\\build\\win64\\unrealeditor\\inc\\recoilpattern\\uht\\recoilpattern.init.gen.cpp",
+            "c:\\users\\hrvoje\\documents\\unreal projects\\recoilpattern_proto\\plugins\\advancedrecoilsystem\\intermediate\\build\\win64\\unrealeditor\\inc\\recoilpattern\\uht\\recoilunitscollection.gen.cpp",
+            "c:\\users\\hrvoje\\documents\\unreal projects\\recoilpattern_proto\\plugins\\advancedrecoilsystem\\source\\recoilpattern\\public\\recoilunitscollection.h",
+            "c:\\users\\hrvoje\\documents\\unreal projects\\recoilpattern_proto\\plugins\\advancedrecoilsystem\\intermediate\\build\\win64\\unrealeditor\\inc\\recoilpattern\\uht\\recoilunitscollection.generated.h",
+            "c:\\users\\hrvoje\\documents\\unreal projects\\recoilpattern_proto\\plugins\\advancedrecoilsystem\\source\\recoilpattern\\private\\recoilpattern.cpp",
+            "c:\\users\\hrvoje\\documents\\unreal projects\\recoilpattern_proto\\plugins\\advancedrecoilsystem\\source\\recoilpattern\\private\\recoilpatternmodule.cpp",
+            "c:\\users\\hrvoje\\documents\\unreal projects\\recoilpattern_proto\\plugins\\advancedrecoilsystem\\source\\recoilpattern\\public\\recoilpatternmodule.h",
+            "c:\\users\\hrvoje\\documents\\unreal projects\\recoilpattern_proto\\plugins\\advancedrecoilsystem\\source\\recoilpattern\\private\\recoilunitscollection.cpp"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

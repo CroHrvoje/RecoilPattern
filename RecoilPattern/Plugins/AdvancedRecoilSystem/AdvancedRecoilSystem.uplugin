@@ -1,0 +1,77 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"EngineVersion" : "5.4",
+	"FriendlyName": "AdvancedRecoilSystem",
+	"Description": "An easy-to-use system with advanced features for weapon recoil",
+	"Category": "Recoil",
+	"CreatedBy": "Hrvoje Jurkovic",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "https://www.fab.com/portal/listings/4bae6c77-b633-4c85-b3cd-93a5413bef96",
+	"SupportURL": "",
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "AdvancedRecoilSystem",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [
+				"Win64",
+				"Win32",
+				"Mac",
+				"IOS",
+				"Android",
+				"Linux",
+				"LinuxArm64",
+				"XBOXONE ",
+				"XSX",
+				"PS4",
+				"PS5",
+				"Switch"
+			]
+		},
+		{
+			"Name": "RecoilPattern",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [
+				"Win64",
+				"Win32",
+				"Mac",
+				"IOS",
+				"Android",
+				"Linux",
+				"LinuxArm64",
+				"XBOXONE ",
+				"XSX",
+				"PS4",
+				"PS5",
+				"Switch"
+			]
+		},
+		{
+			"Name": "RecoilPatternEditor",
+			"Type": "Editor",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [
+				"Win64",
+				"Win32",
+				"Mac",
+				"IOS",
+				"Android",
+				"Linux",
+				"LinuxArm64",
+				"XBOXONE ",
+				"XSX",
+				"PS4",
+				"PS5",
+				"Switch"
+			]
+		}
+	]
+}

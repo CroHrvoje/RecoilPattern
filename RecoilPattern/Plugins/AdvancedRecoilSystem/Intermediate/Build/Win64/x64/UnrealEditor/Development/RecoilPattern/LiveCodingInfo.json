@@ -1,0 +1,13 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.RecoilPattern.cpp.obj": [
+			"RecoilPattern.gen.cpp.obj",
+			"RecoilPattern.init.gen.cpp.obj",
+			"RecoilUnitsCollection.gen.cpp.obj",
+			"RecoilPattern.cpp.obj",
+			"RecoilPatternModule.cpp.obj",
+			"RecoilUnitsCollection.cpp.obj"
+		]
+	}
+}
